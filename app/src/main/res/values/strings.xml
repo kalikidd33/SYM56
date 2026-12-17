@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DocketPulse</string>
+    <string name="nav_feed">Records</string>
+    <string name="nav_warrants">Warrants</string>
+    <string name="nav_investigations">Investigations</string>
+    <string name="nav_sources">Databases</string>
+    <string name="disclaimer_banner">Independent public-records explorer. Not affiliated with any government or law enforcement agency. Never approach wanted individuals.</string>
+    <string name="search_placeholder">Search name, case #, offense, or city…</string>
+    <string name="sync_databases">Sync Databases</string>
+    <string name="syncing_databases">Gathering…</string>
+    <string name="clear_filters">Clear Filters</string>
+</resources>

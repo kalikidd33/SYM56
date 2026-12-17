@@ -1,0 +1,6 @@
+{
+  "name": "DocketPulse",
+  "description": "Independent public-records aggregator to gather, cache locally, and search active warrants and active public-safety investigations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
